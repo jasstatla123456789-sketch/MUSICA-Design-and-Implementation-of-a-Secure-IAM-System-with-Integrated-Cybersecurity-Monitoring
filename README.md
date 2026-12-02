@@ -81,55 +81,55 @@ MUSICA combines a modern user interface with backend authentication and security
 
 The main application interface.
 
-![MUSICA Home Dashboard](Screenshots/Capture.PNG)
+![MUSICA Home Dashboard](Screenshorts/Capture.PNG)
 
 ### 2. Login & Registration Interface
 
 User authentication interface with email/password and social login options.
 
-![MUSICA Login Page](Screenshots/Capture1.PNG)
+![MUSICA Login Page](Screenshorts/Capture1.PNG)
 
 ### 3. Email OTP Notification
 
 An OTP verification email received in Gmail as part of the email-based authentication process.
 
-![MUSICA OTP Email](Screenshots/Capture2.PNG)
+![MUSICA OTP Email](Screenshorts/Capture2.PNG)
 
 ### 4. Two-Step Verification
 
 The OTP verification interface used to provide an additional layer of authentication.
 
-![MUSICA Two-Step Verification](Screenshots/Capture3.PNG)
+![MUSICA Two-Step Verification](Screenshorts/Capture3.PNG)
 
 ### 5. User Profile
 
 User profile and account information management.
 
-![MUSICA User Profile](Screenshots/Capture4.PNG)
+![MUSICA User Profile](Screenshorts/Capture4.PNG)
 
 ### 6. Account Settings
 
 Account configuration and user preference management.
 
-![MUSICA Settings](Screenshots/Capture5.PNG)
+![MUSICA Settings](Screenshorts/Capture5.PNG)
 
 ### 7. Account Security Dashboard
 
 Displays login activity, security information, and available security alerts.
 
-![MUSICA Account Security](Screenshots/Capture6.PNG)
+![MUSICA Account Security](Screenshorts/Capture6.PNG)
 
 ### 8. Backend API Documentation
 
 FastAPI Swagger documentation showing the backend API endpoints.
 
-![MUSICA API Documentation](Screenshots/Capture7.PNG)
+![MUSICA API Documentation](Screenshorts/Capture7.PNG)
 
 ### 9. Password Strength & Verification
 
 Password strength validation and verification interface.
 
-![MUSICA Password Security](Screenshots/Capture8.PNG)
+![MUSICA Password Security](Screenshorts/Capture8.PNG)
 
 ---
 
