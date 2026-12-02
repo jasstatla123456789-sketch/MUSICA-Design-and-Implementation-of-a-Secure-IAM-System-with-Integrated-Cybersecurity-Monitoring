@@ -81,19 +81,19 @@ MUSICA combines a modern user interface with backend authentication and security
 
 The main application interface.
 
-![MUSICA Home Dashboard](Screenshots 1/Capture.PNG)
+![MUSICA Home Dashboard](Screenshots/Capture.PNG)
 
 ### 2. Login & Registration Interface
 
 User authentication interface with email/password and social login options.
 
-![MUSICA Login Page](Screenshots 1/Capture1.PNG)
+![MUSICA Login Page](Screenshots/Capture1.PNG)
 
 ### 3. Email OTP Notification
 
 An OTP verification email received in Gmail as part of the email-based authentication process.
 
-![MUSICA OTP Email](Screenshots 1/Capture2.PNG)
+![MUSICA OTP Email](Screenshots/Capture2.PNG)
 
 ### 4. Two-Step Verification
 
