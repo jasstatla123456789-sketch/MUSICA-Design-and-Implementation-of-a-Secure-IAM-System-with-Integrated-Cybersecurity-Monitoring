@@ -81,7 +81,7 @@ MUSICA combines a modern user interface with backend authentication and security
 
 The main application interface.
 
-![MUSICA Home Dashboard](Screenshots/Capture.PNG)
+![MUSICA Home Dashboard](Screenshots 1/Capture.PNG)
 
 ### 2. Login & Registration Interface
 
