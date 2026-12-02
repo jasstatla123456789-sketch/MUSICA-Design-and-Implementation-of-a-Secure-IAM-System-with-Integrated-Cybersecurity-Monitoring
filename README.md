@@ -87,13 +87,13 @@ The main application interface.
 
 User authentication interface with email/password and social login options.
 
-![MUSICA Login Page](screenshots/Capture1.PNG)
+![MUSICA Login Page](Screenshots 1/Capture1.PNG)
 
 ### 3. Email OTP Notification
 
 An OTP verification email received in Gmail as part of the email-based authentication process.
 
-![MUSICA OTP Email](Screenshots/Capture2.PNG)
+![MUSICA OTP Email](Screenshots 1/Capture2.PNG)
 
 ### 4. Two-Step Verification
 
