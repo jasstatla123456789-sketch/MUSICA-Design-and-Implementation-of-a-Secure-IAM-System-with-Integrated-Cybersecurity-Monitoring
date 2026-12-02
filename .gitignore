@@ -1,0 +1,41 @@
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated builds and caches
+dist/
+.vite/
+build/
+*.log
+
+# Runtime uploads
+backend/uploads/
+
+# Credentials and private keys
+credentials.json
+token.json
+client_secret*.json
+*.pem
+*.key
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
