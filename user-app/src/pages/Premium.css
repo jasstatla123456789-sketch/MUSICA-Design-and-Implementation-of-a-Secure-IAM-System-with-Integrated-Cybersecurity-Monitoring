@@ -1,0 +1,496 @@
+
+/* ==========================================
+   PREMIUM PAGE
+========================================== */
+
+.premium-page {
+  min-height: 100vh;
+  width: 100%;
+  color: #fff;
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(123, 62, 180, 0.22),
+      transparent 50%
+    ),
+    #100b19;
+  font-family: "Poppins", sans-serif;
+}
+
+.premium-page-header {
+  height: 75px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255,255,255,0.09);
+  background: rgba(20, 12, 32, 0.65);
+}
+
+.premium-back-button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d7c4e8;
+  background: transparent;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.premium-back-button:hover {
+  color: #d5a4ff;
+}
+
+.premium-page-brand {
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.premium-page-brand span {
+  color: #c18aff;
+}
+
+/* MAIN CONTENT */
+
+.premium-page-content {
+  width: min(1180px, 90%);
+  margin: auto;
+  padding: 55px 0 65px;
+}
+
+/* INTRO */
+
+.premium-intro {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.premium-intro-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 18px;
+  border-radius: 19px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e4bdff;
+  background: rgba(177, 104, 255, 0.17);
+  border: 1px solid rgba(205, 160, 255, 0.25);
+}
+
+.premium-eyebrow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  color: #d1a0ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.premium-intro h1 {
+  margin: 15px 0 12px;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 850;
+  line-height: 1.2;
+}
+
+.premium-intro h1 span {
+  color: #d0a0ff;
+}
+
+.premium-intro > p {
+  max-width: 550px;
+  margin: auto;
+  color: #bfb0ce;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ZEMS INFO */
+
+.zems-info {
+  max-width: 720px;
+  margin: 0 auto 38px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #e1c4ff;
+  background: rgba(174, 112, 255, 0.09);
+  border: 1px solid rgba(196, 143, 255, 0.2);
+  border-radius: 15px;
+}
+
+.zems-info > svg {
+  flex-shrink: 0;
+}
+
+.zems-info strong {
+  font-size: 13px;
+}
+
+.zems-info p {
+  margin: 4px 0 0;
+  color: #bfb0ce;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* PLAN CARDS */
+
+.premium-plans {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 20px;
+}
+
+.premium-plan-card {
+  position: relative;
+  min-width: 0;
+  padding: 28px 23px 23px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.055);
+  border: 1px solid rgba(255,255,255,0.12);
+  backdrop-filter: blur(18px);
+  transition: 0.25s ease;
+}
+
+.premium-plan-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(195, 140, 255, 0.5);
+}
+
+.featured-plan {
+  background:
+    linear-gradient(
+      150deg,
+      rgba(120, 63, 171, 0.24),
+      rgba(255,255,255,0.055)
+    );
+  border: 1px solid rgba(202, 148, 255, 0.48);
+  box-shadow: 0 10px 40px rgba(137, 70, 200, 0.13);
+}
+
+.selected-plan {
+  outline: 2px solid #c38aff;
+  outline-offset: 2px;
+}
+
+.plan-popular-label,
+.plan-current-label {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+.plan-popular-label {
+  color: #e2baff;
+}
+
+.plan-current-label {
+  top: 35px;
+  color: #a8e6c0;
+}
+
+.plan-icon {
+  width: 47px;
+  height: 47px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  color: #d9b1ff;
+  background: rgba(179, 109, 255, 0.15);
+  margin-bottom: 17px;
+}
+
+.premium-plan-card h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.plan-description {
+  min-height: 38px;
+  margin: 8px 0 18px;
+  color: #bdb0ca;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.plan-price {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.plan-price strong {
+  font-size: 37px;
+  font-weight: 850;
+}
+
+.plan-price div {
+  display: flex;
+  flex-direction: column;
+}
+
+.plan-price div span {
+  color: #e0c2ff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.plan-price small {
+  color: #a99bb8;
+  font-size: 10px;
+}
+
+/* FEATURES */
+
+.plan-features {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 21px 0 24px;
+}
+
+.plan-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #e3d8ed;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.plan-feature svg {
+  flex-shrink: 0;
+  color: #c998ff;
+}
+
+.feature-disabled {
+  color: #81758c;
+}
+
+.feature-disabled svg {
+  color: #766a80;
+}
+
+/* PLAN BUTTON */
+
+.plan-select-button {
+  width: 100%;
+  min-height: 44px;
+  border-radius: 11px;
+  border: 1px solid rgba(205, 165, 255, 0.3);
+  background: rgba(175, 115, 255, 0.12);
+  color: #e6d1ff;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.plan-select-button:hover {
+  background: rgba(175, 115, 255, 0.25);
+}
+
+.premium-select-button {
+  color: #261332;
+  background: linear-gradient(135deg, #e2bdff, #b16aff);
+  border: none;
+}
+
+.premium-select-button:hover {
+  background: linear-gradient(135deg, #efd8ff, #c18aff);
+}
+
+/* ARTIST SECTION */
+
+.artist-benefits {
+  position: relative;
+  overflow: hidden;
+  margin-top: 40px;
+  padding: 27px 30px;
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  border-radius: 19px;
+  background: linear-gradient(
+    110deg,
+    rgba(85, 42, 125, 0.3),
+    rgba(255,255,255,0.045)
+  );
+  border: 1px solid rgba(195, 140, 255, 0.23);
+}
+
+.artist-benefits-icon {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  border-radius: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e1baff;
+  background: rgba(176, 105, 255, 0.18);
+}
+
+.artist-benefits-content {
+  flex: 1;
+}
+
+.artist-benefits-content > span {
+  color: #d1a0ff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.artist-benefits-content h2 {
+  margin: 7px 0;
+  font-size: 20px;
+}
+
+.artist-benefits-content p {
+  max-width: 650px;
+  margin: 0;
+  color: #bfb0ce;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.artist-benefit-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.artist-benefit-points div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #dfc9f2;
+  font-size: 11px;
+}
+
+.artist-benefit-points svg {
+  color: #c998ff;
+}
+
+.artist-benefits-badge {
+  color: #d9adff;
+  opacity: 0.8;
+  flex-shrink: 0;
+}
+
+/* SELECTION MESSAGE */
+
+.plan-selection-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin: 27px auto 0;
+  padding: 14px;
+  color: #b9efcd;
+  background: rgba(67, 170, 110, 0.09);
+  border: 1px solid rgba(110, 220, 150, 0.2);
+  border-radius: 12px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.premium-disclaimer {
+  margin: 23px 0 0;
+  color: #82758e;
+  font-size: 10px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .premium-plans {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin: auto;
+  }
+
+  .premium-plan-card {
+    min-height: 0;
+  }
+
+  .plan-description {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .premium-page-header {
+    height: 65px;
+    padding: 0 17px;
+  }
+
+  .premium-page-brand {
+    font-size: 19px;
+  }
+
+  .premium-back-button {
+    font-size: 11px;
+  }
+
+  .premium-page-content {
+    width: 91%;
+    padding: 38px 0 45px;
+  }
+
+  .premium-intro h1 {
+    font-size: 34px;
+  }
+
+  .premium-intro > p {
+    font-size: 12px;
+  }
+
+  .artist-benefits {
+    align-items: flex-start;
+    padding: 22px 18px;
+    gap: 13px;
+  }
+
+  .artist-benefits-icon {
+    width: 43px;
+    height: 43px;
+  }
+
+  .artist-benefits-content h2 {
+    font-size: 16px;
+  }
+
+  .artist-benefits-badge {
+    display: none;
+  }
+
+  .artist-benefit-points {
+    gap: 11px;
+  }
+}
